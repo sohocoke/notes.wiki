@@ -1,1 +1,0 @@
-![Spotlight field with input which guarantees no search results](https://www.dropbox.com/s/6my9okp2y46zcsi/Screenshot%202018-04-14%2013.11.54.png?dl=0)

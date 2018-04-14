@@ -1,0 +1,3 @@
+![Spotlight field with input which guarantees no search results](https://photos-3.dropbox.com/t/2/AACXmnWA4UkDQdS_kQLmsoQo9fvJCQLY87fdqATboqAEGA/12/33989232/png/32x32/3/1523721600/0/2/Screenshot%202018-04-14%2013.11.54.png/EN6u5BkY2a8CIAIoAg/6ZjpkQUEAWcD1JWJQGEsNsj7dPzB6Zp34lalOcUQqhw?dl=0&preserve_transparency=1&size=2048x1536&size_mode=3)
+
+This will avoid having to place a patch overlay over spotlight search results, should we want to use is as the input UI for web searches.

@@ -2,11 +2,11 @@
 
 
 
-### Highly 
+### Highly.co
 
 - My current highlighting tool.
 - social by default — not the best fit for my needs for highlighting, which is more like personal notes.
-- some compatibility issues with web pages:
+- some compatibility issues with web pages, sadly including those from GitHub:
 [[/images/highly-shifty-page-error.png]]
 
 ### Hypothesis https://web.hypothes.is/
@@ -18,11 +18,13 @@
 
 
 ### Liner
-TODO write down notes.
 
+- The other contender to Highly.
+- Also doesn’t work with GitHub.
 
-### Marker
-TODO investigate.
+### http://Marker.to
+
+no longer current.
 
 
 ## the older ones

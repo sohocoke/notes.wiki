@@ -7,7 +7,7 @@
 - My current highlighting tool.
 - social by default — not the best fit for my needs for highlighting, which is more like personal notes.
 - some compatibility issues with web pages:
-[screenshot]
+[[https://github.com/sohocoke/notes.wiki/blob/master/img/octocat.png|alt=octocat]]
 
 ### Hypothesis https://web.hypothes.is/
 

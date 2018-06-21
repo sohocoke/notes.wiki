@@ -1,5 +1,14 @@
 ## the modern ones
 
+
+
+### Highly 
+
+- My current highlighting tool.
+- social by default — not the best fit for my needs for highlighting, which is more like personal notes.
+- some compatibility issues with web pages:
+[screenshot]
+
 ### Hypothesis https://web.hypothes.is/
 
 - oriented towards academics, researchers, journalist types.
@@ -9,10 +18,6 @@
 
 
 ### Liner
-TODO write down notes.
-
-
-### Highly 
 TODO write down notes.
 
 

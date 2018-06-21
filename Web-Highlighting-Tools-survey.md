@@ -7,7 +7,7 @@
 - My current highlighting tool.
 - social by default — not the best fit for my needs for highlighting, which is more like personal notes.
 - some compatibility issues with web pages:
-[[images/highly-shifty-page-error.png]]
+[[/images/highly-shifty-page-error.png]]
 
 ### Hypothesis https://web.hypothes.is/
 

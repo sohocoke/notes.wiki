@@ -15,7 +15,7 @@
 - open source.
 - user interface not for the uninitiated -- you must really want to use it. couldn't get far enough to assess how effective it was at retrieval of highlighted / annotated content.
 - geared more towards annotation rather than highlighting.
-
+- Chrome extension & bookmarklets; no Safari extension.
 
 ### Liner
 
